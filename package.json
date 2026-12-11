@@ -1,0 +1,13 @@
+{
+  "name": "comandas-atm",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Comandas del taller ATM (impresión y corte) con base de datos propia",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "build": "node scripts/build.js",
+    "test": "node --disable-warning=ExperimentalWarning scripts/prueba.js"
+  },
+  "engines": { "node": ">=22.13" }
+}
