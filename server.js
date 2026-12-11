@@ -236,7 +236,7 @@ async function rutas(req, res) {
     return enviar(res, 200, {
       ok: true, arranque: ARRANQUE, comandas: db.contar(), archivos: u.n,
       almacenamientoMB: Math.round(u.t / 1048576), limiteMB: Math.round(ALMACEN_MAX / 1048576),
-      drive: drive.activo(), clave: !!CLAVE
+      drive: drive.activo(), clave: !!CLAVE, volumen: DATOS === '/data'
     });
   }
   if (!p.startsWith('/api/')) return error(res, 404, 'No existe');
